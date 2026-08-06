@@ -21,6 +21,7 @@ import {
 import { listInputForm, isEmail } from "@/constants";
 import { notifications } from "@mantine/notifications";
 import emailjs from "@emailjs/browser";
+import { trackFormSuccess } from "@/utils/gtm";
 
 const DEFAULT_VALUE = {
   fullName: "",
@@ -162,6 +163,7 @@ const BookingFormSection = () => {
       .then(
         (result) => {
           console.log("send:", result.text);
+          trackFormSuccess(data.phone);
           notifications.show({
             autoClose: 2000,
             title: "Xác Nhận",
