@@ -66,7 +66,7 @@ export const listInputForm = [
       "Điều trị sẹo",
       "Điều trị nám",
       "Trẻ hoá da",
-      "Tư vấn tiêm filler/botox",
+      "Tư vấn tiêm filler",
       "Tư vấn tiêm mesotherapy/BAP",
       "Điều trị bệnh lý",
       "Khác",
